@@ -9,3 +9,8 @@ Os dados ficam no localStorage do navegador, não no GitHub. Use Salvar backup r
 
 ## Publicação
 Crie um repositório no GitHub, envie index.html e README.md na branch main, abra Settings > Pages, escolha Deploy from a branch, main e / (root), e salve. O endereço será exibido na configuração do Pages após a publicação. Em contas gratuitas, Pages geralmente exige repositório público. O código não contém dados de participantes.
+
+## Versão 1.1
+- Anos iniciais: 2026 e 2027; botão + Ano para cadastrar anos posteriores.
+- Exclusão de participante na edição, com confirmação e exclusão dos pagamentos associados. Para preservar histórico, informe o último mês de cobrança.
+- Compatível com os dados locais e backups da versão anterior. Faça backup antes de atualizar.
