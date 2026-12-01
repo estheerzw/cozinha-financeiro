@@ -14,3 +14,4 @@ Crie um repositório no GitHub, envie index.html e README.md na branch main, abr
 - Anos iniciais: 2026 e 2027; botão + Ano para cadastrar anos posteriores.
 - Exclusão de participante na edição, com confirmação e exclusão dos pagamentos associados. Para preservar histórico, informe o último mês de cobrança.
 - Compatível com os dados locais e backups da versão anterior. Faça backup antes de atualizar.
+  
